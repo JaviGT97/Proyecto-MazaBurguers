@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MazaBurguers - Hamburguesería Gourmet</title>
+    <!-- Se enlaza el CSS que contiene los estilos para la estructura de tablas -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Fuentes de Google Fonts: Bebas Neue (Títulos) y Open Sans (Cuerpo) -->
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Open+Sans:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Estructura principal con tabla -->
+    <table class="main-layout" cellpadding="0" cellspacing="0">
+
+        <!-- Fila de la Cabecera (Header) -->
+        <tr class="header-row">
+            <td colspan="3" class="header-cell">
+                <table class="header-table" cellpadding="0" cellspacing="0">
+                    <tr>
+                        <!-- Celda del Logo/Identificación -->
+                        <td class="logo-cell">
+                            <img src="images/mazaburguers_logo.png" alt="MazaBurguers Logo" class="logo-img">
+                            <h1 class="logo-text">MazaBurguers</h1>
+                        </td>
+                        <!-- Celda de la Navegación -->
+                        <td class="nav-cell">
+                            <table class="nav-table" cellpadding="5" cellspacing="0">
+                                <tr>
+                                    <!-- Enlaces de Navegación (Uso de anclajes internos #) -->
+                                    <td><a href="#home" data-es="Inicio" data-en="Home">Inicio</a></td>
+                                    <td><a href="#para-picar" data-es="Para Picar" data-en="Starters">Para Picar</a>
+                                    </td>
+                                    <td><a href="#hamburguesas" data-es="Hamburguesas"
+                                            data-en="Burgers">Hamburguesas</a></td>
+                                    <td><a href="#bocadillos" data-es="Bocadillos y Sándwiches"
+                                            data-en="Sandwiches">Bocadillos y Sándwiches</a></td>
+                                    <td><a href="#postres" data-es="Postres" data-en="Desserts">Postres</a></td>
+                                    <td><a href="#contacto" data-es="Contacto" data-en="Contact">Contacto</a></td>
+                                    <!-- Botón de Interacción (Cambio de Idioma) -->
+                                    <td>
+                                        <button id="lang-toggle" class="lang-btn">
+                                            <img src="images/icono-idioma.png" alt="Cambiar idioma" class="lang-icon">
+                                            <span id="current-lang">ES</span>
+                                        </button>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+
+        <!-- Fila de la Sección Principal (Hero) -->
+        <tr class="hero-row" id="home">
+            <td colspan="3" class="hero-cell">
+                <table class="hero-table" cellpadding="0" cellspacing="0">
+                    <tr>
+                        <!-- Celda de la Animación (Contenido Llamativo) -->
+                        <td class="hero-animation-cell">
+                            <div class="burger-animation">
+                                <!-- Elementos de la animación CSS de la hamburguesa -->
+                                <div class="bun-top"></div>
+                                <div class="lettuce"></div>
+                                <div class="tomato"></div>
+                                <div class="cheese"></div>
+                                <div class="patty"></div>
+                                <div class="bun-bottom"></div>
+                            </div>
+                        </td>
+                        <!-- Celda del Texto Principal (Contenido/Identificación) -->
+                        <td class="hero-text-cell">
+                            <h2 data-es="¡Las mejores hamburguesas de la ciudad!" data-en="The best burgers in town!">
+                                ¡Las mejores hamburguesas de la ciudad!</h2>
+                            <p data-es="Ingredientes frescos, sabores únicos y una experiencia gastronómica inolvidable te esperan en MazaBurguers."
+                                data-en="Fresh ingredients, unique flavors and an unforgettable gastronomic experience await you at MazaBurguers.">
+                                Ingredientes frescos, sabores únicos y una experiencia gastronómica inolvidable te
+                                esperan en Burger House.</p>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+
+        <!-- Fila de Contenido Dinámico (Aquí se cargará el contenido modular) -->
+        <tr class="content-row">
+            <td colspan="3" class="content-cell" id="dynamic-content">
+                <!-- El contenido de picar.html, hamburguesas.html, etc. se cargará aquí mediante JS -->
+            </td>
+        </tr>
+
+        <!-- Fila del Pie de Página (Footer) -->
+        <tr class="footer-row">
+            <td colspan="3" class="footer-cell">
+                <p data-es="© 2024 MazaBurguers. Todos los derechos reservados."
+                    data-en="© 2024 MazaBurguers. All rights reserved.">&copy; 2024 Burger House. Todos los derechos
+                    reservados.</p>
+            </td>
+        </tr>
+    </table>
+
+    <!-- Se incluye el script para la funcionalidad de carga dinámica, cambio de idioma y scroll suave -->
+    <script src="script.js"></script>
+</body>
+
+</html>
